@@ -1,5 +1,8 @@
 # Erdős 151 at order 71
 
+The [exact classification](exact/README.md) gives the kernel-checked
+proof that these three examples exhaust the equality cases.
+
 The sharp clique-transversal bound for vertex-transitive K₄-free graphs
 on 71 vertices is 57. Lean verifies the bound, the existence of three
 pairwise nonisomorphic graphs attaining it, and the condition that
