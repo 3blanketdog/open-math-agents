@@ -1,0 +1,4 @@
+'Erdos151Order83.extremal_examples83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos151Order83.extremal_examples_nonisomorphic83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos151Order83.sharp_lower_example83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos151Order83.H_eighty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
