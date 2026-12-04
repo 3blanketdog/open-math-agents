@@ -1,0 +1,4 @@
+import SharpDistinct89
+
+#print axioms Erdos151Order89.extremal_tau_le
+#print axioms Erdos151Order89.extremal_examples_nonisomorphic89
